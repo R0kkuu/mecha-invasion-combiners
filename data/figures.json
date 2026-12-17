@@ -7,9 +7,9 @@
     "weibo": "https://weibo.com/u/6612946062",
     "notes": "Third-party transforming combiner figures. Not affiliated with Hasbro or TakaraTomy."
   },
-  "lastUpdated": "2026-11-26",
-  "lastUpdatedLabel": "26 Nov 2026, 5:52 PM AEDT",
-  "lastUpdatedIso": "2026-11-26T17:52:47+11:00",
+  "lastUpdated": "2026-12-17",
+  "lastUpdatedLabel": "17 Dec 2026, 5:58 PM AEDT",
+  "lastUpdatedIso": "2026-12-17T17:58:43+11:00",
   "disclaimer": "Unofficial fan catalog. Homage names are collector shorthand, not licensed character names. Specs are taken from official Weibo copy, TFW2005 recaps, Tformers translations, and retailer pages that reproduce factory text. Unknowns are marked unknown — nothing here is invented.",
   "lines": [
     {
@@ -1191,7 +1191,8 @@
           "price": 349.99,
           "currency": "USD",
           "availability": "Preorder · est. Nov 2026 (3 two-packs)",
-          "checked": "2026-10-24"
+          "checked": "2026-12-17",
+          "priceSource": "search"
         },
         {
           "store": "Tokullectibles",
@@ -1200,7 +1201,7 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "Sold out",
-          "checked": "2026-11-26",
+          "checked": "2026-12-17",
           "priceSource": "live",
           "variant": "complete set"
         }
@@ -1322,10 +1323,11 @@
         {
           "store": "BigBadToyStore",
           "url": "https://www.bigbadtoystore.com/product/giant-legion-gla-01-06y-titan-creation-yellow-edition-figure-set-177624",
-          "price": 284.99,
+          "price": 280.99,
           "currency": "USD",
-          "availability": "Preorder · est. Nov 2026",
-          "checked": "2026-10-24"
+          "availability": "Pre-order sold out · est. Nov 2026",
+          "checked": "2026-12-17",
+          "priceSource": "search"
         },
         {
           "store": "TFSafari",
@@ -1334,7 +1336,7 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "In stock",
-          "checked": "2026-11-26",
+          "checked": "2026-12-17",
           "priceSource": "live",
           "wasPrice": 249.99
         },
@@ -1345,7 +1347,7 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "Sold out",
-          "checked": "2026-11-26",
+          "checked": "2026-12-17",
           "priceSource": "live"
         }
       ]
@@ -1482,27 +1484,28 @@
           "price": 275.0,
           "currency": "USD",
           "availability": "In stock",
-          "checked": "2026-11-26",
+          "checked": "2026-12-17",
           "priceSource": "live"
         },
         {
           "store": "ShowZ",
           "url": "https://www.showzstore.com/mecha-invasion-devastator-set-of-6-transparent-version_p7916.html",
-          "price": 249.99,
+          "price": 174.99,
           "currency": "USD",
           "priceType": "full",
-          "availability": "In stock",
-          "checked": "2026-11-10",
+          "availability": "In stock · 30% off",
+          "checked": "2026-12-17",
           "priceSource": "live",
-          "fullPrice": null
+          "fullPrice": null,
+          "wasPrice": 249.99
         },
         {
           "store": "BigBadToyStore",
           "url": "https://www.bigbadtoystore.com/product/giant-legion-gla-01-06c-titan-creation-clear-ver-figure-set-191700",
-          "price": 294.99,
+          "price": 290.99,
           "currency": "USD",
-          "availability": "Preorder · est. Nov 2026",
-          "checked": "2026-11-10",
+          "availability": "Pre-order sold out · est. Nov 2026",
+          "checked": "2026-12-17",
           "priceType": "full",
           "priceSource": "search"
         }
@@ -1696,7 +1699,7 @@
           "price": 365.0,
           "currency": "USD",
           "availability": "Out of stock",
-          "checked": "2026-11-26",
+          "checked": "2026-12-17",
           "priceType": "full",
           "priceSource": "live"
         },
@@ -1707,7 +1710,7 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "In stock",
-          "checked": "2026-11-26",
+          "checked": "2026-12-17",
           "priceSource": "live"
         },
         {
@@ -1717,7 +1720,7 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "In stock",
-          "checked": "2026-11-26",
+          "checked": "2026-12-17",
           "priceSource": "live"
         },
         {
@@ -1727,7 +1730,7 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "In stock",
-          "checked": "2026-11-10",
+          "checked": "2026-12-17",
           "priceSource": "live"
         },
         {
@@ -1959,7 +1962,7 @@
           "price": 105.0,
           "currency": "USD",
           "availability": "Preorder open · est. Nov 2026",
-          "checked": "2026-11-26",
+          "checked": "2026-12-17",
           "priceSource": "live"
         },
         {
@@ -1969,18 +1972,18 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "In stock",
-          "checked": "2026-11-26",
+          "checked": "2026-12-17",
           "priceSource": "live",
           "urlNote": "Listed as GLA upgrade parts (green) / trailer truck; was a $2 deposit on 2026-11-10"
         },
         {
           "store": "ShowZ",
           "url": "https://www.showzstore.com/mecha-invasion-gla-07-upgrade-kits-for-giant-legion-heavy-builder-devastator_p8071.html",
-          "price": 1.0,
+          "price": 89.99,
           "currency": "USD",
-          "priceType": "deposit",
-          "availability": "Pre-order · late Nov 2026",
-          "checked": "2026-11-10",
+          "priceType": "full",
+          "availability": "In stock",
+          "checked": "2026-12-17",
           "priceSource": "live",
           "fullPrice": 89.99
         },
@@ -1991,7 +1994,7 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "In stock",
-          "checked": "2026-11-26",
+          "checked": "2026-12-17",
           "priceSource": "live",
           "wasPrice": 119.99
         },
@@ -2092,24 +2095,24 @@
         {
           "store": "ShowZ",
           "url": "https://www.showzstore.com/mecha-invasion-gla-07y-upgrade-kits-for-giant-legion-heavy-builder-devastator-yellow-version_p8219.html",
-          "price": null,
+          "price": 89.99,
           "currency": "USD",
-          "priceType": "none",
-          "availability": "Listed (price not read: page blocked by Cloudflare check)",
-          "checked": "2026-11-26",
-          "priceSource": "search"
+          "priceType": "full",
+          "availability": "In stock",
+          "checked": "2026-12-17",
+          "priceSource": "live"
         },
         {
           "store": "TFSafari",
           "url": "https://www.tfsafari.com/products/pre-order-mecha-invasion-gla-07y-gla07y-giant-legion-heavy-builder-combiner-upgrade-parts-yellow",
-          "price": 5.0,
+          "price": 89.99,
           "currency": "USD",
-          "priceType": "deposit",
+          "priceType": "full",
           "fullPrice": 89.99,
-          "availability": "Pre-order · Dec 2026–Jan",
-          "checked": "2026-11-26",
+          "availability": "In stock · to be released Dec 2026–Jan",
+          "checked": "2026-12-17",
           "priceSource": "live",
-          "variant": "Deposit only"
+          "variant": "G1 / MISB"
         },
         {
           "store": "Arcane Collect",
@@ -2118,7 +2121,7 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "Listed in stock · est. ship Dec 2026",
-          "checked": "2026-11-26",
+          "checked": "2026-12-17",
           "priceSource": "live"
         }
       ],
@@ -2207,12 +2210,12 @@
         {
           "store": "ShowZ",
           "url": "https://www.showzstore.com/mecha-invasion-gla-07c-upgrade-kits-for-giant-legion-heavy-builder-devastator-clear-version_p8218.html",
-          "price": null,
+          "price": 89.99,
           "currency": "USD",
-          "priceType": "none",
-          "availability": "Listed (price not read: page blocked by Cloudflare check)",
-          "checked": "2026-11-26",
-          "priceSource": "search"
+          "priceType": "full",
+          "availability": "In stock",
+          "checked": "2026-12-17",
+          "priceSource": "live"
         },
         {
           "store": "Arcane Collect",
@@ -2221,7 +2224,7 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "Listed in stock · est. ship Dec 2026 (page titled GLA-07T)",
-          "checked": "2026-11-26",
+          "checked": "2026-12-17",
           "priceSource": "live"
         }
       ],
@@ -3071,5 +3074,5 @@
     "gla-black",
     "gla-07"
   ],
-  "pricesChecked": "2026-11-26"
+  "pricesChecked": "2026-12-17"
 }
