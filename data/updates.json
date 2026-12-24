@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026-12-21-te01a-presale",
+    "date": "2026-12-21",
+    "dateLabel": "21 Dec 2026",
+    "title": "TE01A 觜策 presale price set at 499 yuan, limited release before Lunar New Year",
+    "summary": "On 21 Dec 2026 the official Mecha Invasion Weibo posted “来咯来咯” and reposted a Titan Empyrean TE01A 觜策 product sheet. The sheet gives a presale price of 499 yuan and says a limited quantity will be released before the Lunar New Year (预售优惠价499元，年前少量发售). The 6 Aug 2026 preorder post had listed the price as TBA and planned shipment for Q4 2026.\n\nThe same sheet repeats the published size: 26 cm tall on its own, about 55 cm combined, and about 1 kg. It lists one magnetic eye light and two vehicle lights, a 1:6 FN SCAR heavy machine gun with modular parts and a magnetic grip, a special-effects base (batteries not included) with light and sound, and a figure stand. The finish is described as metallic paint mixed with matte paint.\n\nColour photos that circulated with the sheet are credited by Tformers to reviewer Mangmotion, not to the studio. The sheet itself does not describe the combined mode.",
+    "figureIds": [
+      "te-01a",
+      "te-01"
+    ],
+    "sources": [
+      "https://www.sina.cn/news/detail/5378579827525621.html",
+      "https://www.tfw2005.com/boards/threads/mecha-invasion-bruticus.1294694/page-26",
+      "https://tformers.com/58075",
+      "https://www.sina.cn/news/detail/5328885852149949.html"
+    ],
+    "hero": "images/te-01a/tfw-swindle-10.jpg"
+  },
+  {
     "id": "2026-11-26-gla-07y-07c",
     "date": "2026-11-26",
     "dateLabel": "26 Nov 2026",

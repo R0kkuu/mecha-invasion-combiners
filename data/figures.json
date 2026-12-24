@@ -7,9 +7,9 @@
     "weibo": "https://weibo.com/u/6612946062",
     "notes": "Third-party transforming combiner figures. Not affiliated with Hasbro or TakaraTomy."
   },
-  "lastUpdated": "2026-12-17",
-  "lastUpdatedLabel": "17 Dec 2026, 5:58 PM AEDT",
-  "lastUpdatedIso": "2026-12-17T17:58:43+11:00",
+  "lastUpdated": "2026-12-24",
+  "lastUpdatedLabel": "24 Dec 2026, 5:59 PM AEDT",
+  "lastUpdatedIso": "2026-12-24T17:59:44+11:00",
   "disclaimer": "Unofficial fan catalog. Homage names are collector shorthand, not licensed character names. Specs are taken from official Weibo copy, TFW2005 recaps, Tformers translations, and retailer pages that reproduce factory text. Unknowns are marked unknown — nothing here is invented.",
   "lines": [
     {
@@ -1201,7 +1201,7 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "Sold out",
-          "checked": "2026-12-17",
+          "checked": "2026-12-24",
           "priceSource": "live",
           "variant": "complete set"
         }
@@ -1335,8 +1335,8 @@
           "price": 249.99,
           "currency": "USD",
           "priceType": "full",
-          "availability": "In stock",
-          "checked": "2026-12-17",
+          "availability": "Unavailable",
+          "checked": "2026-12-24",
           "priceSource": "live",
           "wasPrice": 249.99
         },
@@ -1347,7 +1347,7 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "Sold out",
-          "checked": "2026-12-17",
+          "checked": "2026-12-24",
           "priceSource": "live"
         }
       ]
@@ -1484,7 +1484,7 @@
           "price": 275.0,
           "currency": "USD",
           "availability": "In stock",
-          "checked": "2026-12-17",
+          "checked": "2026-12-24",
           "priceSource": "live"
         },
         {
@@ -1494,7 +1494,7 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "In stock · 30% off",
-          "checked": "2026-12-17",
+          "checked": "2026-12-24",
           "priceSource": "live",
           "fullPrice": null,
           "wasPrice": 249.99
@@ -1699,7 +1699,7 @@
           "price": 365.0,
           "currency": "USD",
           "availability": "Out of stock",
-          "checked": "2026-12-17",
+          "checked": "2026-12-24",
           "priceType": "full",
           "priceSource": "live"
         },
@@ -1710,7 +1710,7 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "In stock",
-          "checked": "2026-12-17",
+          "checked": "2026-12-24",
           "priceSource": "live"
         },
         {
@@ -1720,7 +1720,7 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "In stock",
-          "checked": "2026-12-17",
+          "checked": "2026-12-24",
           "priceSource": "live"
         },
         {
@@ -1730,7 +1730,7 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "In stock",
-          "checked": "2026-12-17",
+          "checked": "2026-12-24",
           "priceSource": "live"
         },
         {
@@ -1962,7 +1962,7 @@
           "price": 105.0,
           "currency": "USD",
           "availability": "Preorder open · est. Nov 2026",
-          "checked": "2026-12-17",
+          "checked": "2026-12-24",
           "priceSource": "live"
         },
         {
@@ -1972,7 +1972,7 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "In stock",
-          "checked": "2026-12-17",
+          "checked": "2026-12-24",
           "priceSource": "live",
           "urlNote": "Listed as GLA upgrade parts (green) / trailer truck; was a $2 deposit on 2026-11-10"
         },
@@ -1983,7 +1983,7 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "In stock",
-          "checked": "2026-12-17",
+          "checked": "2026-12-24",
           "priceSource": "live",
           "fullPrice": 89.99
         },
@@ -1994,7 +1994,7 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "In stock",
-          "checked": "2026-12-17",
+          "checked": "2026-12-24",
           "priceSource": "live",
           "wasPrice": 119.99
         },
@@ -2383,14 +2383,16 @@
       "leds": "Magnetic eye lights, magnetic vehicle lights, magnetic swap faces, magnetic weapon grip.",
       "status": "preorder",
       "announced": "ChinaJoy 2026, then Weibo preorder 6 Aug 2026. Gray prototypes on Weibo recap 7 Aug 2026.",
-      "released": "Not yet. Planned Q4 2026 shipment (Weibo item 9).",
-      "priceOfficial": "待公布 / TBA.",
+      "released": "Not yet. 21 Dec 2026 product sheet, reposted by official Weibo: 年前少量发售 (limited quantity before the Lunar New Year). Earlier Weibo plan: Q4 2026.",
+      "priceOfficial": "预售优惠价499元 / presale price 499 yuan (product sheet reposted by official Weibo, 21 Dec 2026).",
       "priceRetail": "Placeholder listings exist (TF-Direct showed USD 1.00 as a stub). Treat real street price as unknown.",
-      "notes": "Each unit includes a 1:6 realistic heavy machine gun with modular parts, plus a special-effects display base. First-batch preorders include a custom bonus. Highly realistic vehicle detailing. Articulation: damped joints, gear joints, alloy joints.",
+      "notes": "Each unit includes a 1:6 realistic heavy machine gun with modular parts, plus a special-effects display base. First-batch preorders include a custom bonus. Highly realistic vehicle detailing. Articulation: damped joints, gear joints, alloy joints. Product sheet reposted by the official Weibo on 21 Dec 2026: about 1 kg; one magnetic eye light and two vehicle lights; 1:6 FN SCAR heavy machine gun with modular parts and a magnetic grip; special-effects base (batteries not included, light and sound); figure stand; metallic and matte paint; presale price 499 yuan; limited quantity before the Lunar New Year.",
       "sources": [
         "https://weibo.com/6612946062/5328885852149949",
         "https://news.tfw2005.com/2026/08/07/mecha-invasion-titan-empyrean-bruticus-swindle-brawl-prototype-images-571474",
-        "https://www.tf-direct.com/mi-te01a-p5943.html"
+        "https://www.tf-direct.com/mi-te01a-p5943.html",
+        "https://www.sina.cn/news/detail/5378579827525621.html",
+        "https://www.tfw2005.com/boards/threads/mecha-invasion-bruticus.1294694/page-26"
       ],
       "images": [
         {
@@ -2559,7 +2561,7 @@
           "note": "Limb role unpublished; no combined photo yet."
         }
       ],
-      "priceShort": "TBA",
+      "priceShort": "¥499 presale",
       "releaseShort": "· ships Q4 2026"
     },
     {
@@ -3074,5 +3076,5 @@
     "gla-black",
     "gla-07"
   ],
-  "pricesChecked": "2026-12-17"
+  "pricesChecked": "2026-12-24"
 }
