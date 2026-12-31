@@ -7,9 +7,9 @@
     "weibo": "https://weibo.com/u/6612946062",
     "notes": "Third-party transforming combiner figures. Not affiliated with Hasbro or TakaraTomy."
   },
-  "lastUpdated": "2026-12-24",
-  "lastUpdatedLabel": "24 Dec 2026, 5:59 PM AEDT",
-  "lastUpdatedIso": "2026-12-24T17:59:44+11:00",
+  "lastUpdated": "2026-12-31",
+  "lastUpdatedLabel": "31 Dec 2026, 5:59 PM AEDT",
+  "lastUpdatedIso": "2026-12-31T17:59:35+11:00",
   "disclaimer": "Unofficial fan catalog. Homage names are collector shorthand, not licensed character names. Specs are taken from official Weibo copy, TFW2005 recaps, Tformers translations, and retailer pages that reproduce factory text. Unknowns are marked unknown — nothing here is invented.",
   "lines": [
     {
@@ -1201,7 +1201,7 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "Sold out",
-          "checked": "2026-12-24",
+          "checked": "2026-12-31",
           "priceSource": "live",
           "variant": "complete set"
         }
@@ -1336,7 +1336,7 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "Unavailable",
-          "checked": "2026-12-24",
+          "checked": "2026-12-31",
           "priceSource": "live",
           "wasPrice": 249.99
         },
@@ -1347,7 +1347,7 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "Sold out",
-          "checked": "2026-12-24",
+          "checked": "2026-12-31",
           "priceSource": "live"
         }
       ]
@@ -1484,7 +1484,7 @@
           "price": 275.0,
           "currency": "USD",
           "availability": "In stock",
-          "checked": "2026-12-24",
+          "checked": "2026-12-31",
           "priceSource": "live"
         },
         {
@@ -1494,7 +1494,7 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "In stock · 30% off",
-          "checked": "2026-12-24",
+          "checked": "2026-12-31",
           "priceSource": "live",
           "fullPrice": null,
           "wasPrice": 249.99
@@ -1699,7 +1699,7 @@
           "price": 365.0,
           "currency": "USD",
           "availability": "Out of stock",
-          "checked": "2026-12-24",
+          "checked": "2026-12-31",
           "priceType": "full",
           "priceSource": "live"
         },
@@ -1710,7 +1710,7 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "In stock",
-          "checked": "2026-12-24",
+          "checked": "2026-12-31",
           "priceSource": "live"
         },
         {
@@ -1720,7 +1720,7 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "In stock",
-          "checked": "2026-12-24",
+          "checked": "2026-12-31",
           "priceSource": "live"
         },
         {
@@ -1730,18 +1730,18 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "In stock",
-          "checked": "2026-12-24",
+          "checked": "2026-12-31",
           "priceSource": "live"
         },
         {
           "store": "SNN Collections",
           "url": "https://snncollections.com/products/mecha-invasion-devastator-set-of-7-black-version",
-          "price": 350.0,
+          "price": 385.0,
           "currency": "USD",
           "priceType": "full",
           "fullPrice": null,
           "availability": "In stock",
-          "checked": "2026-11-26",
+          "checked": "2026-12-31",
           "priceSource": "live"
         }
       ]
@@ -1962,7 +1962,7 @@
           "price": 105.0,
           "currency": "USD",
           "availability": "Preorder open · est. Nov 2026",
-          "checked": "2026-12-24",
+          "checked": "2026-12-31",
           "priceSource": "live"
         },
         {
@@ -1972,7 +1972,7 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "In stock",
-          "checked": "2026-12-24",
+          "checked": "2026-12-31",
           "priceSource": "live",
           "urlNote": "Listed as GLA upgrade parts (green) / trailer truck; was a $2 deposit on 2026-11-10"
         },
@@ -1983,31 +1983,30 @@
           "currency": "USD",
           "priceType": "full",
           "availability": "In stock",
-          "checked": "2026-12-24",
+          "checked": "2026-12-31",
           "priceSource": "live",
           "fullPrice": 89.99
         },
         {
           "store": "Arcane Collect",
           "url": "https://arcanecollect.com/product/mecha-invasion-gla-07-giant-legion-devastator-d-set-upgrade-kit/",
-          "price": 86.95,
+          "price": 89.95,
           "currency": "USD",
           "priceType": "full",
           "availability": "In stock",
-          "checked": "2026-12-24",
+          "checked": "2026-12-31",
           "priceSource": "live",
           "wasPrice": 119.99
         },
         {
           "store": "SNN Collections",
           "url": "https://snncollections.com/products/mecha-invasion-gla-07-upgrade-kit-giant-legion-heavy-builder-devastator",
-          "price": 105.0,
+          "price": 98.0,
           "currency": "USD",
           "priceType": "full",
-          "availability": "In stock (Green / Yellow variants)",
-          "checked": "2026-11-26",
-          "priceSource": "live",
-          "variant": "Green or Yellow"
+          "availability": "Sold out",
+          "checked": "2026-12-31",
+          "priceSource": "live"
         }
       ],
       "partLabel": "Upgrade parts on Devastator"
@@ -3076,5 +3075,5 @@
     "gla-black",
     "gla-07"
   ],
-  "pricesChecked": "2026-12-24"
+  "pricesChecked": "2026-12-31"
 }
